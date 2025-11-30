@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "name": "Projeto Alpha",
+    "start": "2025-01-01",
+    "end": "2025-03-31",
+    "percent": 8.3,
+    "stages": [
+      {
+        "id": 1,
+        "name": "Planejamento",
+        "start": "2025-01-01",
+        "end": "2025-01-15",
+        "percent": 16.7,
+        "position": 1,
+        "activities": [
+          {
+            "id": 1,
+            "name": "Reunião inicial",
+            "desc": "Alinhar objetivos",
+            "start": "2025-01-02",
+            "end": "2025-01-03",
+            "status": "A Fazer",
+            "percent": 0
+          },
+          {
+            "id": 2,
+            "name": "Mapeamento de processos",
+            "desc": "Fluxos atuais",
+            "start": "2025-01-04",
+            "end": "2025-01-10",
+            "status": "Fazendo",
+            "percent": 50
+          },
+          {
+            "id": 3,
+            "name": "",
+            "desc": "",
+            "start": "2025-11-16",
+            "end": "2025-11-16",
+            "status": "A Fazer",
+            "percent": 0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Execução",
+        "start": "2025-01-16",
+        "end": "2025-02-28",
+        "percent": 0.0,
+        "position": 2,
+        "activities": [
+          {
+            "id": 1,
+            "name": "Desenvolvimento módulo A",
+            "desc": "",
+            "start": "2025-01-20",
+            "end": "2025-02-10",
+            "status": "A Fazer",
+            "percent": 0
+          },
+          {
+            "id": 2,
+            "name": "Testes iniciais",
+            "desc": "",
+            "start": "2025-02-11",
+            "end": "2025-02-20",
+            "status": "A Fazer",
+            "percent": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Projeto Beta",
+    "start": "2025-02-01",
+    "end": "2025-04-30",
+    "percent": 8.3,
+    "stages": [
+      {
+        "id": 1,
+        "name": "Design",
+        "start": "2025-02-01",
+        "end": "2025-02-15",
+        "percent": 16.7,
+        "position": 1,
+        "activities": [
+          {
+            "id": 1,
+            "name": "Wireframes",
+            "desc": "Layouts iniciais",
+            "start": "2025-02-01",
+            "end": "2025-02-05",
+            "status": "A Fazer",
+            "percent": 0
+          },
+          {
+            "id": 2,
+            "name": "Prototipagem",
+            "desc": "",
+            "start": "2025-02-06",
+            "end": "2025-02-15",
+            "status": "Fazendo",
+            "percent": 50
+          },
+          {
+            "id": 3,
+            "name": "Teste",
+            "desc": "teste",
+            "start": "2025-11-19",
+            "end": "2026-01-13",
+            "status": "A Fazer",
+            "percent": 0
+          },
+          {
+            "id": 4,
+            "name": "Finalizacao",
+            "desc": "Finalizacao",
+            "start": "2025-11-20",
+            "end": "2025-11-24",
+            "status": "Concluído",
+            "percent": 100
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Implementação",
+        "start": "2025-02-16",
+        "end": "2025-04-15",
+        "percent": 0.0,
+        "position": 2,
+        "activities": [
+          {
+            "id": 1,
+            "name": "Front-end",
+            "desc": "",
+            "start": "2025-02-16",
+            "end": "2025-03-31",
+            "status": "A Fazer",
+            "percent": 0
+          },
+          {
+            "id": 2,
+            "name": "Back-end",
+            "desc": "",
+            "start": "2025-03-01",
+            "end": "2025-04-15",
+            "status": "A Fazer",
+            "percent": 0
+          }
+        ]
+      }
+    ]
+  }
+]
